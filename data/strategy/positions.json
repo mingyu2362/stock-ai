@@ -24,9 +24,9 @@
   }
  ],
  "market": {
-  "date": "2026-12-01",
-  "kospi": 5284.58,
-  "kospi_ma": 5967.89,
+  "date": "2026-12-02",
+  "kospi": 5348.86,
+  "kospi_ma": 5947.38,
   "ok": false
  },
  "mode": "aggressive",
@@ -42,5 +42,5 @@
   "atr_trail": 3.0,
   "market_ma": 60
  },
- "updated_at": "2026-12-02T09:30:02+09:00"
+ "updated_at": "2026-12-03T06:51:02+09:00"
 }
