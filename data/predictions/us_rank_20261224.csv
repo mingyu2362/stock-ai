@@ -1,0 +1,102 @@
+﻿code,rank,score,name,last_date,last_close,liquid,fresh,buyable
+MU.O,1,0.49285874,마이크론 테크놀로지,2026-12-23,,False,True,False
+SHOP.O,2,0.49239993,쇼피파이,2026-12-23,,False,True,False
+RKLB.O,3,0.4923363,로켓 랩,2026-12-23,,False,True,False
+SPCX.O,4,0.49207416,스페이스X,2026-12-23,,False,True,False
+SNDK.O,5,0.49172172,샌디스크,2026-12-23,,False,True,False
+GEHC.O,6,0.49141884,GE 헬스케어,2026-12-23,,False,True,False
+MRNA.O,7,0.49138844,모더나,2026-12-23,,False,True,False
+CMCSA.O,8,0.49138844,컴캐스트,2026-12-23,,False,True,False
+CPRT.O,9,0.49138844,코파트,2026-12-23,,False,True,False
+FANG.O,10,0.49135527,다이아몬드백 에너지,2026-12-23,,False,True,False
+ODFL.O,11,0.49135527,올드 도미니언 프라이트 라인,2026-12-23,,False,True,False
+PDD.O,12,0.49135527,핀둬둬 ADR,2026-12-23,,False,True,False
+ORLY.O,13,0.49135527,오레일리 오토모티브,2026-12-23,,False,True,False
+ISRG.O,14,0.49135527,인튜이티브 서지컬,2026-12-23,,False,True,False
+DXCM.O,15,0.49135527,덱스컴,2026-12-23,,False,True,False
+WDAY.O,16,0.49135527,워크데이,2026-12-23,,False,True,False
+MSFT.O,17,0.49135527,마이크로소프트,2026-12-23,,False,True,False
+PYPL.O,18,0.49135527,페이팔 홀딩스,2026-12-23,,False,True,False
+ROST.O,19,0.49135527,로스 스토어스,2026-12-23,,False,True,False
+PCAR.O,20,0.49135527,파카,2026-12-23,,False,True,False
+TMUS.O,21,0.49135527,T-모바일 US,2026-12-23,,False,True,False
+TTWO.O,22,0.49135527,테이크-투 인터랙티브 소프트웨어,2026-12-23,,False,True,False
+VRTX.O,23,0.49135527,버텍스 파마슈티컬,2026-12-23,,False,True,False
+AMAT.O,24,0.49135527,어플라이드 머티어리얼즈,2026-12-23,,False,True,False
+ADBE.O,25,0.49135527,어도비,2026-12-23,,False,True,False
+TRI.O,26,0.49135527,톰슨 로이터,2026-12-23,,False,True,False
+ADSK.O,27,0.49135527,오토데스크,2026-12-23,,False,True,False
+ABNB.O,28,0.4912629,에어비앤비,2026-12-23,,False,True,False
+HON.O,29,0.49124095,허니웰 인터내셔널,2026-12-23,,False,True,False
+KDP.O,30,0.49124095,큐리그 닥터 페퍼,2026-12-23,,False,True,False
+SNPS.O,31,0.49119934,시놉시스,2026-12-23,,False,True,False
+CDNS.O,32,0.49119934,케이던스 디자인 시스템즈,2026-12-23,,False,True,False
+DASH.O,33,0.49119934,도어대시,2026-12-23,,False,True,False
+BKNG.O,34,0.49119934,부킹 홀딩스,2026-12-23,,False,True,False
+BKR.O,35,0.49119934,베이커 휴즈,2026-12-23,,False,True,False
+AMZN.O,36,0.49119934,아마존닷컴,2026-12-23,,False,True,False
+ALNY.O,37,0.49119934,앨나일램 파마슈티컬스,2026-12-23,,False,True,False
+MNST.O,38,0.49119934,몬스터 베버리지,2026-12-23,,False,True,False
+KLAC.O,39,0.49119934,KLA,2026-12-23,,False,True,False
+MELI.O,40,0.49119934,메르카도리브레,2026-12-23,,False,True,False
+NFLX.O,41,0.49119934,넷플릭스,2026-12-23,,False,True,False
+GOOG.O,42,0.49119934,알파벳 Class C,2026-12-23,,False,True,False
+FER.O,43,0.49119934,페로비알,2026-12-23,,False,True,False
+TSLA.O,44,0.49119934,테슬라,2026-12-23,,False,True,False
+HONA.O,45,0.49119934,허니웰 에어로스페이스,2026-12-23,,False,True,False
+MSTR.O,46,0.4911133,스트래티지,2026-12-23,,False,True,False
+GOOGL.O,47,0.49103132,알파벳 Class A,2026-12-23,,False,True,False
+CSCO.O,48,0.49083936,시스코 시스템즈,2026-12-23,,False,True,False
+REGN.O,49,0.49075866,리제네론 파마슈티컬스,2026-12-23,,False,True,False
+ROP.O,50,0.49075866,로퍼 테크놀로지스,2026-12-23,,False,True,False
+IDXX.O,51,0.49075866,아이덱스 래보라토리스,2026-12-23,,False,True,False
+ADP.O,52,0.49063313,오토매틱 데이터 프로세싱,2026-12-23,,False,True,False
+PAYX.O,53,0.49056956,페이첵스,2026-12-23,,False,True,False
+AEP.O,54,0.49056956,아메리칸 일렉트릭 파워 컴퍼니,2026-12-23,,False,True,False
+AMGN.O,55,0.49056956,암젠,2026-12-23,,False,True,False
+CCEP.O,56,0.49056956,코카-콜라 유로퍼시픽 파트너스,2026-12-23,,False,True,False
+EXC.O,57,0.49056956,엑셀론,2026-12-23,,False,True,False
+AAPL.O,58,0.49056956,애플,2026-12-23,,False,True,False
+PEP.O,59,0.49056956,펩시코,2026-12-23,,False,True,False
+SBUX.O,60,0.49056956,스타벅스,2026-12-23,,False,True,False
+XEL.O,61,0.49056956,엑셀 에너지,2026-12-23,,False,True,False
+INTU.O,62,0.49056956,인튜이트,2026-12-23,,False,True,False
+MDLZ.O,63,0.49056956,몬덜리즈 인터내셔널,2026-12-23,,False,True,False
+MAR.O,64,0.49056956,메리어트 인터내셔널,2026-12-23,,False,True,False
+GILD.O,65,0.49056956,길리어드 사이언시스,2026-12-23,,False,True,False
+CSX.O,66,0.49056956,CSX,2026-12-23,,False,True,False
+FAST.O,67,0.49056956,패스널,2026-12-23,,False,True,False
+CTAS.O,68,0.49056956,신타스,2026-12-23,,False,True,False
+COST.O,69,0.49056956,코스트코 홀세일,2026-12-23,,False,True,False
+LIN.O,70,0.49056956,린드,2026-12-23,,False,True,False
+WMT.O,71,0.49056956,월마트,2026-12-23,,False,True,False
+META.O,72,0.49038807,메타,2026-12-23,,False,True,False
+QCOM.O,73,0.48966917,퀄컴,2026-12-23,,False,True,False
+ASML.O,74,0.48951325,ASML 홀딩 ADR,2026-12-23,,False,True,False
+PANW.O,75,0.48910078,팔로 알토 네트웍스,2026-12-23,,False,True,False
+LRCX.O,76,0.4887848,램 리서치,2026-12-23,,False,True,False
+WDC.O,77,0.4886514,웨스턴 디지털,2026-12-23,,False,True,False
+MPWR.O,78,0.4886514,모놀리식 파워 시스템즈,2026-12-23,,False,True,False
+FTNT.O,79,0.4886514,포티넷,2026-12-23,,False,True,False
+LITE.O,80,0.4886514,루멘텀 홀딩스,2026-12-23,,False,True,False
+STX.O,81,0.4886514,씨게이트,2026-12-23,,False,True,False
+MRVL.O,82,0.4886514,마벨 테크놀로지 그룹,2026-12-23,,False,True,False
+CRWD.O,83,0.4886495,크라우드 스트라이크 홀딩스,2026-12-23,,False,True,False
+TER.O,84,0.48862886,테라다인,2026-12-23,,False,True,False
+AXON.O,85,0.48838925,액손 엔터프라이스,2026-12-23,,False,True,False
+AVGO.O,86,0.48838925,브로드컴,2026-12-23,,False,True,False
+DDOG.O,87,0.48838922,데이터도그,2026-12-23,,False,True,False
+PLTR.O,88,0.488129,팔란티어 테크놀로지스,2026-12-23,,False,True,False
+NXPI.O,89,0.48783827,NXP 세미콘덕터,2026-12-23,,False,True,False
+CRWV.O,90,0.48781097,코어위브,2026-12-23,,False,True,False
+MCHP.O,91,0.4877747,마이크로칩 테크놀러지,2026-12-23,,False,True,False
+ARM.O,92,0.4875488,암 홀딩스 ADR,2026-12-23,,False,True,False
+AMD.O,93,0.4875488,AMD(어드밴스드 마이크로 디바이시스),2026-12-23,,False,True,False
+NVDA.O,94,0.4874082,엔비디아,2026-12-23,,False,True,False
+TXN.O,95,0.48725227,텍사스 인스트루먼트,2026-12-23,,False,True,False
+ADI.O,96,0.48725227,애널로그 디바이시스,2026-12-23,,False,True,False
+CEG.O,97,0.486992,콘스텔레이션 에너지,2026-12-23,,False,True,False
+ALAB.O,98,0.48667398,아스테라 랩스,2026-12-23,,False,True,False
+INTC.O,99,0.48636785,인텔,2026-12-23,,False,True,False
+NBIS.O,100,0.4861076,네비우스 그룹,2026-12-23,,False,True,False
+APP.O,101,0.48553172,앱러빈,2026-12-23,,False,True,False
